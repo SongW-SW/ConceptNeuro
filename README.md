@@ -22,7 +22,7 @@ pip install rpy2
 2) Data
 
 - Place the following files under `./data/`:
-  - `FC_data.pkl` (pre-extracted rs-fMRI FC tensor and metadata). If you have the original RData file (`rsFC_03mm_glasser_379x379xn7844.RData`), you can generate `FC_data.pkl` using the helper function inside `FC_Graph_visualization.py` (requires R + rpy2).
+  - `FC_data.pkl` (pre-extracted rs-fMRI FC tensor and metadata). If you have the original RData file (`rsFC_03mm_glasser_379x379xn7844.RData`), you can generate `FC_data.pkl` using the helper function inside `train.py` (requires R + rpy2).
 - Keep the label CSVs in the repository root as provided:
   - `abcd_diagnosis_sum_baseline_n11976.csv`
   - `baseline_ocd_anx_labels.csv`
