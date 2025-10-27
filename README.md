@@ -1,6 +1,5 @@
-# ConceptNeuro
 
-# ICLR 2026 Submission: Concept_Medical
+# ICLR 2026 Submission: ConceptNeuro
 
 This repository is provided for ICLR 2026 submission review and reproducibility.
 
