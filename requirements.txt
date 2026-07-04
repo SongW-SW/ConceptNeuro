@@ -1,0 +1,23 @@
+# Core scientific stack
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+tqdm
+networkx
+
+# Deep learning
+torch>=1.12
+# torch-geometric must be installed to match your torch + CUDA build.
+# See https://pytorch-geometric.readthedocs.io/en/latest/install/installation.html
+torch-geometric
+
+# Optional: NIfTI I/O for process_nii.py
+nibabel
+
+# Optional: regenerate FC_data.pkl from the original RData
+# rpy2
+
+# Optional: clip.py (Replicate zero-shot example)
+# replicate
