@@ -1,13 +1,12 @@
-# Concept-Guided Functional Connectivity Graph Learning
+# Interpretable Neuropsychiatric Diagnosis via Concept-Guided Graph Neural Networks
 
-Research code for **concept-guided brain functional-connectivity (FC) graph
-learning** on rs-fMRI data, applied to disorder-vs-healthy classification
+Research code for **Interpretable Neuropsychiatric Diagnosis via Concept-Guided Graph Neural Networks** on rs-fMRI data, applied to disorder-vs-healthy classification
 (OCD / Anxiety vs Healthy). The pipeline builds per-subject FC graphs from
 the Glasser 379-region parcellation, optionally runs contrastive
 pretraining, then trains a lightweight GCN classifier and computes
 concept–region similarity scores for interpretability.
 
-Companion repository for the ICLR 2026 submission.
+
 
 ---
 
