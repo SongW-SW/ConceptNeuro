@@ -152,11 +152,11 @@ API key to the repository — the `.gitignore` covers `.env` files.
 ## Citation
 
 ```bibtex
-@inproceedings{concept_medical_iclr2026,
-  title     = {Concept-Guided Functional Connectivity Graph Learning},
-  author    = {Anonymous},
-  booktitle = {International Conference on Learning Representations (ICLR)},
-  year      = {2026}
+@article{wang2025interpretable,
+  title={Interpretable Neuropsychiatric Diagnosis via Concept-Guided Graph Neural Networks},
+  author={Wang, Song and Lei, Zhenyu and Tan, Zhen and Li, Jundong and Rasero, Javier and Zhang, Aiying and Agarwal, Chirag},
+  journal={arXiv preprint arXiv:2510.03351},
+  year={2025}
 }
 ```
 
